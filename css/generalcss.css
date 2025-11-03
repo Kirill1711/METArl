@@ -1,0 +1,81 @@
+html {
+    scroll-behavior: smooth;
+}
+.container-fluid {
+    margin: auto;
+    width: 1440px;
+    height: 100%;
+}
+
+
+.bg__picture {
+    background-size: cover;
+    background-image: url('../img/contant/bg-pic.jpg');
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    width: 100%;
+    padding-top: 120px;
+    padding-bottom: 120px;
+    z-index: 100;
+    position: relative;
+}
+
+.animation__fadeIn {
+    animation: fadeIn 1s forwards;
+    animation-delay: 0.5s;
+    opacity: 0;
+}
+
+@keyframes fadeIn {
+     from {
+    opacity: 0;
+    transform: translateY(300px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media screen and (max-width: 1440px) {
+    .container-fluid {
+        width: 1200px;
+    }
+}
+
+@media screen and (max-width: 1200px) {
+    .container-fluid {
+        width: 1024px;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .container-fluid {
+        width: 990px;
+    }
+}
+
+@media screen and (max-width: 990px) {
+    .container-fluid {
+        width: 880px;
+    }
+}
+
+@media screen and (max-width: 880px) {
+    .container-fluid {
+        width: 768px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .container-fluid {
+        width: 576px;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .container-fluid {
+        width: 320px;
+    }
+}

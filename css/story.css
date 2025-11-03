@@ -1,0 +1,122 @@
+.story {
+    width: 100%;
+    height: 100%;
+    padding: 2em 0;
+    background-color: #000000;
+}
+
+.story h2 {
+    font-weight: 400;
+    font-size: 37px;
+    line-height: 45px;
+    font-family: 'Audiowide';
+    color: #FFFFFF;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.story__wrapper {
+    padding: 2em 0;
+    display: flex;
+    flex-direction: row;
+    animation: fadeIn 2s forwards;
+    animation-delay: 1s;
+    opacity: 0;
+}
+.story__left {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-left: 2em;
+}
+
+.story__title {
+    width: 280px;
+    height: 70px;
+    color: #FFFFFF;
+    font-size: 16px;
+    line-height: 16px;
+    font-family: 'DM Mono';
+    transition: all 0.1s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.story-active {
+    color: #8DFD1B;
+    background-color: #222222;
+}
+
+.story__right {
+    width: 70%;
+    background-color: #222222;
+    transition: all 0.1s;
+}
+
+.founders__block {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.founders-img {
+    width: 170px;
+    height: 253px;
+    margin: 3em;
+}
+.founders__text, .partners__block, .future__block {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2em;
+    padding: 1.5em 0;
+}
+.partners__block, .future__block {
+    margin: 0 2em;
+}
+
+.founders__text h4 {
+    padding-left: 1em;
+    color: #8DFD1B;
+    border-left: 1px solid #8DFD1B;
+    font-family: 'DM Mono';
+    font-size: 21px;
+    line-height: 32px;
+}
+.founders__text p, .partners__block p, .future__block p{
+    font-family: 'Inter';
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 25px;
+    color: #FFFFFF;
+}
+.active-block {
+    display: block;
+}
+.unactive-block {
+    display: none;
+}
+
+
+
+
+@media screen and (max-width: 768px) {
+    .story__wrapper {
+        flex-direction: column;
+    }
+    .story__left {
+        margin: 0;
+        flex-direction: row;
+    }
+    .story__title {
+        width: 33%;
+    }
+    .story__right {
+        width: 100%;
+    }
+    .founders__block  {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

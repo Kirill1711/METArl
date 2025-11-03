@@ -1,0 +1,147 @@
+header {
+    position: fixed;
+    width: 100%;
+    height: 80px;
+    padding: 2em 0;
+    background-color: #000000;
+    z-index: 500;
+}
+.header__wrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 2em;
+    justify-content: space-between;
+}
+.header__logo {
+    width: 123px;
+    height: 32px;
+    margin-left: 50px;
+}
+
+nav, .burger__menu {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 3em;
+}
+.burger__menu {
+    margin-top: 2em;
+}
+
+nav a, .burger__menu a {
+    font-family: 'DM Mono';
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 16px;
+    color: #FFFFFF;
+    transition: 0.3s;
+}
+nav a:hover {
+    color: #8DFD1B;
+}
+
+.header__social, .burger__social {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 7px;
+    margin-right: 50px;
+}
+.social-item {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    justify-content: center;
+    background-color: #FFFFFF;
+    align-items: center;
+    transition: 0.3s;
+    cursor: pointer;
+    border-radius: 50%;
+}
+.social-item  img {
+    width: 20px;
+    height: 20px;
+}
+.social-item:hover {
+    background-color: #FDDD0A;
+}
+.burger__logo {
+    display: none;
+}
+.burger__menu {
+    display: none;
+}
+.open-close-burger {
+    cursor: pointer;
+    display: none;
+    width: 30px;
+    height: 31px;
+    flex-direction: column;
+    justify-content: space-around;
+}
+.open {
+    width: 100%;
+    height: 2px;
+    background-color: #FFFFFF;
+    transition: all 0.1s;
+}
+.close {
+    display: none;
+    width: 100%;
+    height: 2px;
+    background-color: #FFFFFF;
+    transition: all 0.1s;
+    transform: rotate(45deg);
+}
+.close::after {
+    content: '';
+    display: block;
+    width: 100%;
+    height: 2px;
+    background-color: #FFFFFF;
+    transition: all 0.2s;
+    transform: rotate(90deg);
+}
+
+.active {
+    display: flex;
+}
+.unactive {
+    display: none !important;
+}
+.painted {
+    background-color: #42006A;
+}
+.nopainted {
+    background-color: #000000;
+}
+
+@media screen and (max-width:768px) {
+    .header__wrapper nav, .header__social {
+        display: none;
+    }
+    .header__logo, .header__social {
+        margin: 0;
+    }
+    .burger__menu {
+        background-color: #42006A;
+        height: 270px;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        padding: 1em 0;
+    }
+    .burger__social {
+        margin: 0;
+    }
+    .burger__logo {
+        display: block;
+    }
+    .header__wrapper {
+        align-items: center;
+    }
+    .open-close-burger {
+        display: flex;
+    }
+}

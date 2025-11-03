@@ -1,0 +1,90 @@
+.wave {
+    width: 100%;
+    height: 100%;
+    background-color: #000000;
+    padding: 2em 0;
+}
+.wave__wrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.wave__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2em;
+    margin-left: 1em;
+    width: 45%;
+}
+.wave__container h1 {
+    font-family: 'Audiowide';
+    font-weight: 400;
+    color: #FFFFFF;
+    font-size: 38px;
+    line-height: 45px;
+    text-transform: uppercase;
+}
+.color-grey {
+    color: #A8A8A8 !important;
+}
+
+.wave__container h3 {
+    font-family: 'DM Mono';
+    font-weight: 400;
+    font-size: 21px;
+    line-height: 32px;
+    color: #8DFD1B;
+    padding-left: 1em;
+    border-left: 2px solid #8DFD1B;
+}
+.wave__container p {
+    font-family: 'Inter';
+    font-size: 16px;
+    line-height: 25px;
+    color: #FFFFFF;
+    font-weight: 400;
+}
+.wave__container button {
+    width: 245px;
+    height: 42px;
+    color: #FFFFFF;
+    font-size: 16px;
+    line-height: 16px;
+    font-weight: 400;
+    border: 1px solid #8DFD1B;
+    background-image: linear-gradient(#8DFd18, #8DFD18);
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    background-size: 0% 100%;
+    transition: background-size .5s, color .5s;
+}
+
+.wave__container button:hover{
+    background-size: 100% 100%;
+}
+
+.discord__container {
+    align-items: flex-start;
+}
+.discord__container h1 span {
+    color: #8DFD18;
+}
+
+@media screen and (max-width: 768px) {
+    .wave__wrapper {
+        flex-direction: column;
+    }
+    .wave__container {
+        width: 100%;
+        margin: 0;
+    }
+    .wave__container h3 {
+        border: none;
+        padding: 0;
+    }
+    .discord__container {
+        gap: 2em;
+        margin-bottom: 1.5em;
+    }
+}
